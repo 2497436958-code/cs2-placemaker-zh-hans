@@ -1,0 +1,8 @@
+# Local game and editor files
+*.dll
+*.pdb
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "Placemaker.Category.surface.crop": "农田路面",
+  "Placemaker.Category.surface.crop.soil": "耕作土壤路面",
+  "Placemaker.Category.surface.crop.plowed": "犁耕土壤路面",
+  "Placemaker.Category.surface.crop.rows": "作物垄路面",
+  "Placemaker.Category.surface.crop.green": "青绿作物路面",
+  "Placemaker.Category.surface.crop.straw": "秸秆／谷物路面",
+  "Placemaker.Category.surface.crop.flower": "开花作物路面",
+  "Placemaker.Category.surface.crop.lavender": "薰衣草色作物路面",
+  "Placemaker.Category.surface.crop.yellow": "黄色作物路面",
+  "Placemaker.Category.decal.farm": "农用小径贴花",
+  "Placemaker.GroundCover.Issue.Painted": "没有安装农田路面，因此田地改为绘制在地形上（永久）。",
+  "Placemaker.Common.Issue.ObjectBudget": "此设计本想放置 {0} 个物件；{2} 个重复道具被精简，以保持接近 {1} 个。田地和花坛改为绘制成地面路面。"
+}

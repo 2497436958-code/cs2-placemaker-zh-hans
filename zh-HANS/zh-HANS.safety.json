@@ -1,0 +1,10 @@
+{
+  "Placemaker.Issue.CutoutNotZonable": "商铺地块临街的一侧无法被游戏分区。它被留给公园。",
+  "Placemaker.Issue.BuildingsKept": "有 {0} 栋建筑挡在路上。它们被保留：其地块上不会建造任何东西。",
+  "Placemaker.Issue.BuildingsLeftOut": "有 {0} 个部分被舍弃或裁掉，以避开现有建筑。",
+  "Placemaker.Problem.OnlyBuildings": "涂画区域下面只有画笔规则要避让的东西（建筑、其他建造、分区、水面）。换个地方涂画，或者修改规则。",
+  "Placemaker.Hint.BuildingsKept": "所选范围内的 {0} 栋建筑将保留：其地块上不会建造任何东西。",
+  "Placemaker.Settings.PaintAvoidBuildings": "涂画：避让建筑",
+  "Placemaker.Settings.PaintAvoidBuildings.Desc": "普通涂画会把建筑地块从涂画区域中挖掉（涂画时以红色阴影标示）。关闭 = 旧有行为：轮廓会覆盖建筑，建造后它们仍然保留。",
+  "Placemaker.Why.AreaTooSmall": "需要更大的区域（至少 {0} m²）。"
+}
